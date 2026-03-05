@@ -2,20 +2,40 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>SearX Search</title>
+<title>Search</title>
+
 <style>
-body { margin:0; font-family:sans-serif; }
-#bar { padding:10px; background:#111; }
-input { width:70%; padding:8px; }
-button { padding:8px; }
-iframe { width:100%; height:90vh; border:none; }
+body{
+margin:0;
+font-family:sans-serif;
+}
+
+#bar{
+background:#111;
+padding:10px;
+}
+
+input{
+width:70%;
+padding:8px;
+}
+
+button{
+padding:8px;
+}
+
+iframe{
+width:100%;
+height:90vh;
+border:none;
+}
 </style>
 </head>
 
 <body>
 
 <div id="bar">
-<input id="q" placeholder="Search">
+<input id="q" placeholder="Search the web">
 <button onclick="search()">Search</button>
 </div>
 
@@ -23,9 +43,10 @@ iframe { width:100%; height:90vh; border:none; }
 
 <script>
 function search(){
-let query=document.getElementById("q").value;
+let q=document.getElementById("q").value;
+
 document.getElementById("results").src=
-"https://searxng.canine.tools/search?q="+encodeURIComponent(query);
+"https://whoogle.privacydev.net/search?q="+encodeURIComponent(q);
 }
 </script>
 
